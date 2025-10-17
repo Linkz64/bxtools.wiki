@@ -5,8 +5,10 @@
 Also known as: Surface Patch, Bezier Patch, NURBS Surface (_with bezier interpolation_)
 
 A patch is made up of 2 parts, the **control points** and the resulting **tessellated mesh**.
-The control points are the parts that the user (you) interacts with in the editor. The tessellated mesh is the visual result you see, i.e the final polygons.<br>
-Patches use fancy and complicated math to turn the points into smooth surfaces. Perfect for SSX levels. Luckily you don't have to worry about the math. It's all done in the background!<br>
+The control points are the parts that the user interacts with in the editor. The tessellated mesh is a preview of the final polygons.
+
+Patches are mainly used to build terrain in SSX. That includes the main track, hills and cliffs. They're also used for infrastructure such as roads, rooftops and tunnels.
+
 That being said, you may find that patch editing is not that intuitive at first. If you want to give the best experience to the player you need to make sure to follow the best practices.
 
 <!---
