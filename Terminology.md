@@ -31,7 +31,7 @@ This is Blender's built-in patch type. It allows free control over all points an
 
 
 Limitations:<br>
-\-Notice how the edge of the left surface patch has a ramp? That is an incorrectly tessellated mesh. If exported it would look like the one on the right in game.
+\-Notice how the edge of the left surface patch has a ramp? That is an incorrectly tessellated mesh. If exported it would look like the one on the right in game.<br>
 <img width="601" height="280" alt="image" src="https://github.com/user-attachments/assets/304ca6c9-791e-413f-aaa8-274d65af9d88" /><br>
 \- No automatic alignment. You will have to select all the points surrounding the edge of a segment if you want smooth continuity.<br>
 For example. If you wanted to create a hill on figure A. You would have to select the 6 points between the segments (figure B). Then move them up (figure C).<br>
